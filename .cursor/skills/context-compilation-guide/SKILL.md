@@ -31,11 +31,14 @@ Search these locations in priority order:
 - `.cursor/agents/` - Cursor IDE agents
 - `.cline/agents/` - Cline agents
 - `.agents/` - Generic agent storage
+- `.agents/skills/` - Canonical project skills
 - `agents/` - Project-specific agents
 - `.ai/` - Alternative AI tooling
 - `prompts/` or `system-prompts/` - Prompt collections
-- `.cursor/skills/` - Project-specific skills
-- `~/.cursor/skills/` - Personal skills (if accessible)
+- `.cursor/skills/` - Cursor skill links/mirrors
+- `~/.agents/skills/` - Personal skill registry (if accessible)
+- `~/.codex/skills/` - Codex skill links/system skills (if accessible)
+- `~/.cursor/skills/` - Personal Cursor skills (if accessible)
 
 For each agent/skill, extract: name, description, purpose, capabilities, tools, constraints, communication style, integration points.
 

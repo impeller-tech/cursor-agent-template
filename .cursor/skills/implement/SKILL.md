@@ -1,5 +1,11 @@
 ---
 name: implement
+description: Implement
+disable-model-invocation: true
+---
+
+---
+name: implement
 description: "Implement design document following project conventions and patterns"
 args:
   - name: design_doc

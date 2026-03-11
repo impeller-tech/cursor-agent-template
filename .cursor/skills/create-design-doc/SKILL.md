@@ -1,5 +1,11 @@
 ---
 name: create-design-doc
+description: Create Design Document
+disable-model-invocation: true
+---
+
+---
+name: create-design-doc
 description: "Create design document with functional specifications based on PRD phase"
 args:
   - name: prd_phase

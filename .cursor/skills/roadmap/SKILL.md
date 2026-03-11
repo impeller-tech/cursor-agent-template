@@ -1,3 +1,9 @@
+---
+name: roadmap
+description: Roadmap - Feature & Improvement Suggestions
+disable-model-invocation: true
+---
+
 # Roadmap: Feature & Improvement Suggestions
 
 Analyze the codebase and generate a visual roadmap of potential features and improvements. Track progress with todos.
