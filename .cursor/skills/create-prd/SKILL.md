@@ -1,5 +1,11 @@
 ---
 name: create-prd
+description: Create PRD
+disable-model-invocation: true
+---
+
+---
+name: create-prd
 description: "Create Product Requirements Document that defines a product and establishes implementation phases"
 args:
   - name: product_name

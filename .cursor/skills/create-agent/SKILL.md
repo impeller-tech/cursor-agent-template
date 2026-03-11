@@ -1,5 +1,11 @@
 ---
 name: create-agent
+description: Agent Creator
+disable-model-invocation: true
+---
+
+---
+name: create-agent
 description: "Generate a complete Cursor subagent from natural language description with validation and best practices. Creates .md files in .cursor/agents/ format compatible with Cursor's native subagent system."
 args:
   - name: input

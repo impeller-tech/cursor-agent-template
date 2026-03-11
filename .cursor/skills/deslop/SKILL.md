@@ -1,5 +1,11 @@
 ---
 name: deslop
+description: Remove AI Code Slop
+disable-model-invocation: true
+---
+
+---
+name: deslop
 description: "Remove AI-generated code slop from branch by analyzing diff against main. Identifies and removes unnecessary comments, defensive code, type casts, and style inconsistencies introduced by AI assistants."
 args:
   - name: base_branch
